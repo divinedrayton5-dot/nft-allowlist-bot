@@ -1,0 +1,1 @@
+{"dependencies":{"dotenv":"^18.0.10","viem":"^2.0.0"},"description":"Skeleton for OpenSea signed (allowlist / FCFS / GTD) mints: SIWE login, eligibility check, mint-build fetch, timed fire.","name":"opensea-allowlist-bot-skeleton","private":true,"scripts":{"start":"node bot.js"},"type":"module","version":"0.1.0"}
